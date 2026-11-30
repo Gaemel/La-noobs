@@ -26,10 +26,10 @@
     - [[Thijs]]: "Lernen wirst du ganz sicher etwas."  
   - [[Gideon Poxwell]] nickt einmal und kommt mit. [[Sir Emmentaler]] fährt sie, und [[Thijs]] ist sich im Klaren darüber, dass dies [[Gideon Poxwell]]s erster Kontakt mit dem größeren Kreis wird.  
 
-- **Ein Fremder in der Wohnung**  
+- **Ein Fremder in der Villa**  
   - [[Thijs]] und [[Gideon Poxwell]] treffen bei [[Dianzu]] ein. Der will wissen, wer der Fremde ist. [[Gideon Poxwell]] sagt geradeheraus, dass er zu [[ALWA]] möchte, und lässt sich auf Nachfrage über seine Beweggründe aus.  
   - [[Dianzu]] eröffnet ihm daraufhin knapp, dass [[ALWA]] nicht mehr unter ihnen ist — Einzelheiten nennt er keine. [[Einar]] klopft mitten in diesem Gespräch an die Tür und bekommt mit, dass [[Dianzu]] erst [[Thijs]] und nun auch [[Gideon Poxwell]] davon berichtet hat.  
-  - [[Lexy Sexy]] verlässt die Wohnung und fährt zu [[Therese Voerman]].  
+  - [[Lexy Sexy]] verlässt die Villa und fährt zu [[Therese Voerman]].  
 
 - **Ein Schluck Blut**  
   - [[Dianzu]] gibt [[Thijs]] von seinem Blut. [[Thijs]] nutzt dabei seine Caitiff-Begabung, sich aus dem Blut eines Kindred eine von dessen Disziplinen zu leihen — und merkt dadurch zwangsläufig, was [[Dianzu]] überhaupt beherrscht. Zwischen der Präsenz, die er erwartet hat, findet er **Verdunkelung**, die weder zu [[Dianzu]] noch zu dessen Klan passt. Er trägt sie aus dem Zug selbst davon, und nicht nur angerissen.  
@@ -41,7 +41,7 @@
   - [[Einar]] bestätigt ihm, dass es sich um eine Diablerie gehandelt hat, dass er die verschlungene Seele offenbar noch nicht überwunden hat und die beiden noch miteinander ringen. Stärker müsse er sich inzwischen aber fühlen. Möglicherweise sei bei der Sache etwas schiefgelaufen; man werde es im Auge behalten. Ob er das Konzert wirklich durchziehen wolle?  
   - [[Dianzu]] erwähnt, dass er [[Thijs]] erzählt hat, mit [[ALWA]] sei etwas vorgefallen und er sei tot.  
   - Anschließend ruft er [[Lexy Sexy]] an und fragt, ob sich ein Double oder ein Hologramm auf die Bühne stellen ließe, während er selbst dahinter singt.  
-  - [[Thijs]] hört nicht alles, aber genug. Zusammen mit dem, was er eben aus [[Dianzu]]s Blut geschmeckt hat, ergibt es für ihn ein eindeutiges Bild: [[Dianzu]] hat [[ALWA]] diableriert. Er geht nach oben und verlässt die Wohnung.  
+  - [[Thijs]] hört nicht alles, aber genug. Zusammen mit dem, was er eben aus [[Dianzu]]s Blut geschmeckt hat, ergibt es für ihn ein eindeutiges Bild: [[Dianzu]] hat [[ALWA]] diableriert. Er geht nach oben und verlässt die Villa.  
   - [[Gideon Poxwell]] fällt auf, dass er geht, und fragt, was los sei. [[Thijs]] sagt, wenn er das richtig verstanden habe, hätten die beiden unten gerade über eine Diablerie gesprochen. Er sei sich nicht sicher, wolle damit aber nichts zu tun haben, und rät ihm, ebenfalls zu gehen. [[Gideon Poxwell]] ist etwas perplex, doch sein Forscherdrang überwiegt: Er bleibt.  
 
 - **Gideon sieht sich um**  

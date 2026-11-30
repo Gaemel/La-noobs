@@ -65,7 +65,7 @@
   - [[Gideon Poxwell]] ruft [[Linda Applestone]] an, seine frühere Verlobte, die an der Schule unterrichtet, und vergewissert sich, dass es ihr gut geht.  
   - Dabei sieht er das [[Langschiff]] vor sich hin kokeln.  
   - Er ruft [[Thijs]] an. Viel erfährt er nicht: Über den Vorfall gebe es nichts Großes zu wissen, und es habe sich alles erledigt.  
-  - Gideon beschließt, alles verschwinden zu lassen, was auf Vampire hindeutet. Mit seinen Angestellten löscht er das Langschiff und schafft es in die Klinik. Die Angestellten überzeugt er dabei nicht gerade mit Fingerspitzengefühl: Das Biest spricht unüberhörbar mit, und eben deshalb packen sie an.  
+  - Gideon beschließt, alles verschwinden zu lassen, was auf Vampire hindeutet. Mit seinen Angestellten löscht er das Langschiff und schafft es zur Klinik, auf den Parkplatz vor der Praxis. Die Angestellten überzeugt er dabei nicht gerade mit Fingerspitzengefühl: Das Biest spricht unüberhörbar mit, und eben deshalb packen sie an.  
 
 - **Plünderung**  
   - [[Thijs]] geht zum Blutlager des [[Weinladen]]s und räumt ab, was er tragen kann.  
