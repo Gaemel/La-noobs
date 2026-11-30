@@ -56,7 +56,7 @@
   - **Was Dianzu in diesem Moment zusammensetzt**  
     - [[Dianzu]] nimmt den Dolch, und etwas rastet ein. "Was… was hat er dir angetan?"  
     - [[Linda Swan]] sieht nicht [[ALWA]] an, sondern ihn: "Er hat mich holen lassen. [[ALWA]]. Er hat mich nicht selbst angefasst. Er hat es andere tun lassen. [[Jofrey]] war einer von ihnen." Mehr sagt sie dazu nicht; für sie ist [[Jofrey]] abgeschlossen.  
-    - Damit fällt für [[Dianzu]] alles an seinen Platz. Als er [[Linda Swan]] versehentlich gewandelt hatte, hatte er sich im Vertrauen an [[ALWA]] gewandt und ihn gebeten, auf sie aufzupassen – gerade vor solchen Gefahren (Nacht 9). Stattdessen hat [[ALWA]] sie holen lassen.  
+    - Damit fällt für [[Dianzu]] alles an seinen Platz. Als er [[Linda Swan]] versehentlich gewandelt hatte, hatte er sich im Vertrauen an [[ALWA]] gewandt und ihn gebeten, auf sie aufzupassen – gerade vor solchen Gefahren (Nacht 6). Stattdessen hat [[ALWA]] sie holen lassen.  
     - Während er den Dolch hält, kommen die Erinnerungen – nicht als ein Moment, sondern als Bruchstücke, die er seit Nächten mit sich trägt. Vor allem fällt ihm das Muster auf: Wo es eng wurde, zog [[ALWA]] sich in den Schatten zurück.  
       - Beim [[Wallmart]]-Zwischenfall war er dabei und griff nicht ein; [[Thijs]] und [[Étienne]] gingen vor.  
       - Bei der Nervenheilanstalt war er nicht sichtbar anwesend – wusste hinterher aber Bescheid, was drinnen geschehen war. [[Dianzu]] schließt daraus auf **Verdunkelung**, ohne es beweisen zu können.  

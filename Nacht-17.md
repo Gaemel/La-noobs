@@ -368,6 +368,13 @@
     - [[Haiku]]: Aus dem Park.  
   - Elowen stellt sich ebenfalls vor.  
     - [[Haiku]]: Ich folge ALWAs Spur. Sein Name hängt noch in der Luft. Wisst ihr etwas?  
+    - [[Gideon Poxwell]]: Verzeihen Sie die Direktheit, aber Ihre Physiologie ist bemerkenswert. Dürfte ich Sie bei Gelegenheit untersuchen? Fürs Erste würde mir schon eine kleine Gewebeprobe genügen.  
+  - Haiku winkt ab. Gideon reicht ihr eine seiner Visitenkarten.  
+    - [[Gideon Poxwell]]: Falls Sie es sich anders überlegen, würde ich mich sehr freuen, von Ihnen zu hören. Ich finde das wirklich faszinierend.  
+    - [[Haiku]]: Oh, gewiss. Und hier, nehmt auch die meine.  
+  - Spöttisch hält sie eine Karte hoch, ohne sie ihm wirklich hinzuhalten. Gideon nimmt sie dankend entgegen.  
+    - [[Gideon Poxwell]]: Das ist aber sehr freundlich von Ihnen.  
+  - Haiku stutzt kurz, dann zuckt sie mit den Schultern.  
   - Dann taucht ein Mann mit den entstellten Zügen eines Nosferatu auf. Er stellt sich nicht vor. Er will nur wissen, warum sie nach ALWA suchen.  
     - [[Gideon Poxwell]]: Ich möchte mit den hier Verantwortlichen über ALWAs letzte Momente sprechen.  
 

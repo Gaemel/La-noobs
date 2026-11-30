@@ -1,0 +1,262 @@
+## [[2023.06.17]] - **Besuch der Anarchen** (öffentliches Wissen)  
+### Sessions:: [[Session 29]]  
+### Tags:: #Tag  
+
+> Öffentliche Fassung: Ein Vorgang am Ende der Nacht, den nur eine Figur kennt, ist hier nicht ausformuliert. Alles andere entspricht dem Haupt-Log.
+
+- **Tobis gute Nachricht**  
+  - [[Nu]] ist allein in [[Dianzu]]s Villa. [[Serafin]] macht sich auf den Weg zu ihm.  
+  - [[Gideon Poxwell]] wacht in seiner Praxis auf, und [[Tobi]] steht schon vor ihm.  
+    - [[Tobi]]: Chef, gute Nachrichten! Ich hab alle Hebel in Bewegung gesetzt. Es gab da einen Spezialauftrag, so was haben wir hier selten, und ich hab ein bisschen was hingebogen. Jetzt ist er bei uns. Sie wollten doch unbedingt einen Toten. Ein Patient, dessen Gehirn tot ist! Damit können wir unser Profil erweitern, dann finden wir die Ursache auch beim Hirntod. Er liegt unten und ist bereit zur Obduktion.  
+  - Gideon ist hocherfreut.  
+
+- **Besuch der Anarchen**  
+  - Es klopft. Gideon öffnet. Vor der Tür stehen [[Livia Jara]] und ein Mann, den sie am Arm zurückhalten muss.  
+    - Der Mann: Wo sind die Drecksäcke? Mir wurde gesagt, die scheiß Speichellecker wohnen bei dir. Gib sie raus, dann lass ich dich auch in Ruhe.  
+    - [[Livia Jara]]: Lass uns doch erst mal reingehen.  
+  - Gideon führt die beiden in das Zimmer, in dem [[Elowen]] sitzt.  
+    - Der Mann: Bist du 'ne Hecata?  
+    - [[Elowen]]: Nein. Nur ein bisschen verrückt.  
+    - Der Mann: Dann hol die Viecher her. Ich würd sie gern ihrer Bestimmung zuführen. Ihr wart gestern dabei, als die den Verräter gekrönt haben.  
+  - Gemeint sind [[Haiku]] und [[Breaker]], die in Nacht 19 im [[Elysium]] den Angreifer [[Nines Rodriguez]] vernichtet haben, und mit dem Verräter der neue Prinz [[Carter Blake]].  
+    - [[Gideon Poxwell]]: Ich bin überrascht, dass Ihnen die Krönung missfällt.  
+    - Der Mann: Dass Blake jetzt euer scheiß Prinz ist, darum geht's gar nicht. Die haben Nines kaltgemacht. Und dann, als Allererstes … was war noch … Man hört da so Gerüchte. Kontakt zu [[Tremere]] ist immer schlecht.  
+    - Der Mann: Wir haben da 'ne kleine Schwierigkeit. Wie mächtig sind die beiden?  
+    - [[Livia Jara]]: Wir hatten ja schon das eine oder andere vertraulichere Gespräch, und das hier sollte auch unter uns bleiben. Nines ist schon länger verschwunden, seit der Nacht, in der es hier um die Ecke dieses Feuerwerk gab. Das ist merkwürdig. Dass er ins Elysium rennt und sich dort umbringen lässt? Der hätte euch den Arsch aufgerissen.  
+  - Mit dem Feuerwerk meint sie die Explosion aus Nacht 15, bei der Prinz [[LaCroix]] starb, gleich bei Gideon um die Ecke.  
+    - [[Gideon Poxwell]]: Sie vermuten also, dass er dazu gezwungen wurde.  
+    - [[Livia Jara]]: Oder dass jemand schon vorher seinen endgültigen Tod zu verantworten hat und jetzt nur noch eine offizielle Geschichte gebraucht hat. Überleg mal: Schusswaffen. Nicht mal Leuchtspurmunition. Warum rennt er da rein? Warum reißt er dem Kerl nicht einfach die Eier ab? Wie gesagt, ich schlage vor, was mein werter Freund schon gesagt hat: Wir rufen die beiden [[Giovanni]] an und unterhalten uns nett mit ihnen. Dann wird hier keinem etwas zuleide getan.  
+    - [[Gideon Poxwell]]: Ich weiß nicht einmal, ob die beiden an unserer gemeinsamen Sache noch interessiert sind, an [[ALWA]].  
+  - Gideon wählt die Nummer von Haikus Visitenkarte aus Nacht 17. Es meldet sich eine Firma.  
+    - [[Gideon Poxwell]]: Guten Abend. Ein gewisser Sergeant Breaker hat bei mir eine Dachtür beschädigt. Ist er zu erreichen?  
+    - Die Stimme am Telefon: Kontaktdaten können wir leider nicht herausgeben. Wir könnten aber jemanden vorbeischicken, der sich den Schaden ansieht.  
+    - [[Gideon Poxwell]]: Nein, danke, so wichtig ist es nicht. Und wie steht es mit der Dame Haiku? Es ginge um eine Untersuchung, für meine Forschung.  
+  - Auch damit wird er abgewiesen. Weder an Breaker noch an Haiku kommt er heran.  
+  - Gideon erzählt den beiden, was gestern im Elysium geschah.  
+
+- **Bone-Crushers Regeln**  
+  - Der Mann: Nur so als Info für euch beide: [[Tank]] und die Jungs haben neulich so 'ne Cam-Hure aufgemischt. Sagen wir's so: Wenn da keiner dazwischengegangen wär, wär der jetzt nicht mehr unter uns.  
+  - Gemeint ist offenbar Tanks Angriff auf Serafin in Nacht 17, den [[Lord Henry]] beendet hat.  
+    - Der Mann: Den Tipp gibt's gratis. Wenn einer seine [[Domäne]] verteidigt oder dich einer aus seiner Domäne rausprügelt, dann ist das Sport. Tut weh, bringt aber keinen um. Fair game.  
+    - [[Gideon Poxwell]]: Sehr interessant. Eine Art ritualisierter Revierkampf also.  
+    - Der Mann: Genau. Bis zum ersten Blut, oder bis einer nicht mehr kann.  
+    - [[Gideon Poxwell]]: Bis zum ersten Blut? Aber unsereins blutet doch gar nicht so schnell.  
+  - Der Mann stutzt kurz.  
+    - Der Mann: Äh … jedenfalls. Sobald einer 'ne tödliche Waffe zieht, ist Schluss mit Sport, dann wird ohne Bandagen gekämpft. Die [[Rote Sonja]] ist da ziemlich fix dabei. Wenn du die Hunde mit Feuer bewirfst, werfen die zurück. Und wenn du mit Feuer ankommst, dann geh davon aus, dass sie dir dein Feuerschwert in den Arsch schieben.  
+  - Mit dem Feuerschwert spielt er auf Serafins Degen an, dessen Klinge in Flammen aufgehen kann.  
+    - [[Gideon Poxwell]]: Wie soll das überhaupt gehen? Ich habe einen Anti-Feuer-Reflex. Faszinierend, dann bin ich mit diesem Schreck vor dem Feuer also nicht allein. Offenbar eine Gegebenheit unseres Zustands.  
+  - Der Mann stellt sich vor: [[Jack Tomson]], genannt Bone-Crusher.  
+
+- **Gregors Ende**  
+  - Hinter Jack taucht wie aus dem Nichts eine Gestalt auf und rammt ihm einen Pflock in den Rücken. Jack erstarrt auf seinem Stuhl. Es ist [[Gregor Havitch]].  
+  - Livia springt auf und geht auf den [[Nosferatu]] los. Elowen ruft nach Gideon. Livia und Gregor prügeln sich heftig.  
+  - Gideon greift ein. Er nutzt seine **Blutmagie**, um das Tier in sich anzurufen, und greift dabei zu tief: Das Biest antwortet heftiger, als ihm lieb ist, der Hunger überwältigt ihn, und er verfällt in **Raserei**.  
+  - Gemeinsam drängen Livia und Gideon Gregor zurück. Elowen versucht, Jack den Pflock herauszuziehen, schafft es aber nicht ganz.  
+  - Gregor gewinnt die Oberhand und schleudert Livia quer durch den Raum.  
+  - Endlich bekommt Elowen den Pflock heraus. Jack kommt zu sich, steht auf einmal hinter Gregor und pfählt ihn mit demselben Pflock. Dann schlagen alle auf den Erstarrten ein.  
+    - [[Jack Tomson]]: Ist das deiner?  
+    - [[Gideon Poxwell]]: Er betrachtet mein Haus als seine Domäne und schikaniert mich.  
+    - [[Jack Tomson]]: Ich schlag dir Folgendes vor. Wenn sich eure beiden toten Vögel melden, ruft ihr uns einfach an.  
+  - Er schreibt eine Telefonnummer auf den Tisch.  
+    - [[Jack Tomson]]: Und ihr kümmert euch um das da. Davon kein Wort an irgendwen. Guten Appetit.  
+  - Gideon sieht sich in seinem verwüsteten Zimmer um.  
+    - [[Gideon Poxwell]]: Oh nein. Nicht schon wieder ein Feng-Shui-Inneneinrichter.  
+  - Gideon schafft den gepfählten Gregor in den Keller.  
+
+- **Serafin bei Nu**  
+  - [[Serafin]] klingelt an [[Dianzu]]s Villa. Das Anwesen ist noch immer schwer gezeichnet, kaum eine Fensterscheibe ist heil geblieben. Auch das große Glasfenster in der Mitte der Haustür ist herausgebrochen.  
+  - [[Nu]] erscheint auf der anderen Seite, und die beiden begrüßen sich durch das Loch in der Tür.  
+    - [[Serafin]]: Hallo.  
+    - [[Nu]]: Komm doch rein.  
+  - Nu schließt auf und öffnet die Tür. Der Durchgang wird dadurch nur unwesentlich größer. Serafin entgeht die Absurdität des Moments nicht.  
+  - Sie setzen sich aufs Sofa.  
+    - [[Serafin]]: Du warst ja damals dabei. Du weißt, dass ich gern herausfinden möchte, was [[ALWA]] alles angestellt hat.  
+    - [[Nu]]: Vor seinem Ableben, meinst du.  
+    - [[Serafin]]: Ich möchte herausfinden, wer [[Giuseppe Giovanni]] diableriert hat.  
+    - [[Nu]]: Was ich sicher weiß, ist die Sache mit [[Linda]]. Ich hab sie aus Versehen gewandelt, und ALWA hat sofort angeboten zu helfen. Er wollte sie in unsere Welt einführen und dafür sorgen, dass mein kleines Missgeschick geheim bleibt. Dafür wollte er Gefallen, gleich zwei große. Und dann war sie plötzlich verschwunden.  
+    - [[Serafin]]: Und du hast ihm nicht misstraut?  
+    - [[Nu]]: Doch, klar. Ich hab ihn sogar gezwungen, mir die Wahrheit zu sagen, damals unten in der Kanalisation. Ich hab ihn gefragt, ob er sie entführt hat oder ob er sie hat. Er hat Nein gesagt. Und das Krasse ist: Das stimmte sogar. Er hat sie nicht selbst entführt, er hat sie holen lassen, von [[Jofrey]]. Und wo sie war, wusste er in dem Moment wirklich nicht. Er hätte nur Jofrey fragen müssen. Ich hab einfach die falschen Fragen gestellt.  
+  - Gemeint sind Dianzus Bitte an ALWA in Nacht 6 und das Gespräch unter **Revelation** in Nacht 7. Dass ALWA sie über Jofrey hatte holen lassen, sagte Linda selbst in Nacht 12.  
+    - [[Serafin]]: Er hat dich also mit der Wahrheit belogen.  
+    - [[Nu]]: Genau so. Das Problem hat er gelöst, aber sie wurde entführt und gefoltert. Ansonsten weiß ich eigentlich nur, was in dem Zeitungsartikel steht, den [[Elowen]] geschrieben hat.  
+    - [[Serafin]]: Den hat Elowen geschrieben?  
+    - [[Nu]]: Joa, schon. Jedenfalls sind bei meinem Konzert noch ein paar komische Dinge passiert. Da hat sich ja die Familie [[Giovanni]] aus dem Nichts gemeldet und wollte die Security machen. Die haben sich richtig aufgedrängt.  
+    - [[Serafin]]: Deswegen habe ich jetzt Probleme mit ihnen.  
+    - [[Nu]]: Im Gegenzug sollte ich das Geld spenden, an eine Stiftung, die sie mir genannt hatten. Hab ich auch gemacht. Nur … ich glaub, das mit der Stiftung hab ich missverstanden. Ich dachte, das wär nur ein Vorschlag. Irgendwas in mir meinte, die [[Maggie-Tailor-Stiftung]] wär die bessere Wahl. Da ging's dann hin.  
+    - [[Serafin]]: Irgendetwas in dir?  
+    - [[Nu]]: Bauchgefühl. Und kurz nach dem Konzert kam ALWAs Ende. Linda hatte mir erzählt, was er alles getrieben hat, und er wurde hingerichtet.  
+    - [[Serafin]]: Hättest du ihn nur getötet … Aber man erzählt sich, du hättest ihn diableriert.  
+    - [[Nu]]: Sonst wär ich ziemlich sicher auch nicht davongekommen. Mir wurde literally sein Herz in die Hand gelegt.  
+    - [[Serafin]]: Du wurdest also gezwungen.  
+    - [[Nu]]: Von den Maskierten. 'Ne Gruppe Menschen, die ich nicht kannte.  
+    - [[Serafin]]: Bist du sicher, dass es Menschen waren? Menschen essen für gewöhnlich keine Menschen.  
+    - [[Serafin]]: Als Nu hat [[Garry Golden]] dich in den Klan der [[Nosferatu]] aufgenommen.  
+    - [[Nu]]: Aber er und [[Rita]] wissen, dass ich nicht Nu bin. Rita hat mir ja geholfen. Und die [[Blutjagd]] wurde offiziell aufgehoben.  
+    - [[Serafin]]: Die Strafe wurde nicht vollstreckt. Wer weiß, ob das zählt. Meinst du nicht, man könnte sie jederzeit wieder ausrufen, sobald jemand erfährt, dass du noch existierst?  
+    - [[Nu]]: Garry hat mir versprochen, dass die Blutjagd ganz aufgehoben ist, wenn ein paar Dinge zustande kommen, und die sind zustande gekommen. Da kommt nichts mehr. Mein Plan ist, mich ein bisschen unauffälliger zu verhalten und mich der richtigen Seite zur Verfügung zu stellen.  
+    - [[Serafin]]: Und welche ist die richtige Seite?  
+    - [[Nu]]: Das versuch ich gerade rauszufinden. Was meinst du?  
+    - [[Serafin]]: Ich schätze die Freiheit der [[Anarchen]], aber die Sicherheit der [[Camarilla]]. Und ich möchte mit Leuten zu tun haben, die sich aus Schwierigkeiten heraushalten können.  
+    - [[Nu]]: Und was ist mit [[Madam Rich]] und [[Thijs]]?  
+    - [[Serafin]]: Mit Madam Rich habe ich mich zerstritten, und Thijs hat mich im Stich gelassen und ist nicht mehr aufzufinden. Und nun muss ich mir anhören, ich würde mich an Kindern vergehen.  
+    - [[Nu]]: Mir geht's darum, dass wir uns als Gruppe zusammengehörig fühlen. So viele sind wir ja gar nicht.  
+    - [[Serafin]]: Diesen Blutmagiern kann man nicht trauen.  
+    - [[Nu]]: Und die Malkavianerin? Die war bisher echt vertrauenswürdig und hat nichts verraten. Und sieht dabei auch noch verdammt gut aus.  
+    - [[Serafin]]: Du findest Elowen nicht nur deshalb sympathisch, weil sie dir gefällt?  
+    - [[Nu]]: Nein, nicht nur deswegen. Sie wollte extra die Geschichte aufdecken, wie ALWA alles vertuscht hat.  
+    - [[Serafin]]: Bitte sag mir, dass du dafür nicht verantwortlich bist.  
+    - [[Nu]]: Das war ihr Plan. Sie wollte das unbedingt veröffentlichen.  
+    - [[Serafin]]: Dass du lebst, macht mein langfristiges Ziel sehr schwer. Erinnerst du dich an [[Michael]], im [[Elysium]] in Nacht 11? Er ist unschuldig, und ich weiß es. Zumindest glaube ich, dass am Ende ALWA diableriert hat und Michael nur der Sündenbock ist.  
+    - [[Nu]]: Aber ein Teil von ALWA lebt doch noch.  
+    - [[Serafin]]: Moment. Wie meinst du das, ein Teil von ALWA lebt noch?  
+    - [[Nu]]: Na ja … wir tragen ihn doch alle ein Stück weit im Herzen.  
+  - Serafin sieht ihn nur an.  
+    - [[Nu]]: Wenn's mir nicht gut ging, hab ich ihn manchmal schon noch gehört. Das mit dem Diablerieren lief wohl nicht so ganz glatt.  
+  - Serafin schweigt.  
+    - [[Nu]]: Gar keine Nachfrage dazu?  
+    - [[Serafin]]: Ich habe es vermutet. Wie ich darüber denken soll, weiß ich noch nicht. Deshalb vorerst kein Kommentar.  
+    - [[Serafin]]: Aber ich war eigens mit den [[Hecata]] hier, um Spuren zu finden, und du hast nichts gesagt.  
+    - [[Serafin]]: Gut. Wenn er das nächste Mal zu sprechen ist, frag ihn, wie das mit Giuseppe ablief und warum dessen Nachkomme bei Gideon liegt. Die Hecata wollen mir ja bei der Sache mit ALWA helfen. Vielleicht können sie auch helfen, mit der Stimme in dir Kontakt aufzunehmen.  
+    - [[Nu]]: Ich will einfach nur weniger Stress.  
+    - [[Serafin]]: Und deshalb hier noch einmal die [[Traditionen]] der Camarilla:  
+      - Im Elysium wird nicht gerappt.  
+      - Nachkommen nur mit Erlaubnis deiner Ältesten.  
+      - Wir sind unseren Ältesten gehorsam.  
+      - Nicht über elektronische Wege kommunizieren.  
+
+- **Ankunft bei Gideon**  
+  - Serafin und Nu fahren zu [[Gideon Poxwell]]. Als sie ankommen, verlassen gerade zwei Tätowierte die Praxis und fahren auf ihren Motorrädern davon: [[Livia Jara]] und [[Jack Tomson]].  
+  - Drinnen spricht [[Tobi]] Gideon an.  
+    - [[Tobi]]: Ähm, Herr Doktor, soll ich fragen, oder soll ich den Lärm im Zimmer einfach ignorieren?  
+    - [[Gideon Poxwell]]: Ja, äh … wir brauchen neue Möbel. Aber ich kümmere mich erst einmal darum.  
+    - [[Tobi]]: Ich bereite den Spezialpatienten vor.  
+    - [[Gideon Poxwell]]: Ja, bitte, tu das.  
+  - Es klopft. Gideon öffnet.  
+    - [[Nu]]: Guten Abend. Ich hab gehört, hier gibt's Ärger.  
+    - [[Gideon Poxwell]]: Oh, von wem hast du das denn gehört?  
+    - [[Nu]]: Bubba hat geschrieben. Bubba, bist du da?  
+    - [[Gideon Poxwell]]: Oh, ist er hier?  
+    - [[Nu]]: In seiner SMS stand, beim Doc scheint's Probleme zu geben.  
+  - Gemeint ist [[Hubba Bubba]].  
+    - [[Gideon Poxwell]]: Aber kommt doch erst einmal herein. Ich habe heute einige Experimente vor, ich weiß ja nicht, was eure Pläne sind. Ich schätze, ich bin ein paar Stunden damit beschäftigt, und [[Elowen]] wollte mir assistieren.  
+    - [[Gideon Poxwell]]: So wie ich es verstanden habe, wollen die Hecata nur deshalb etwas über ALWA wissen, weil sie etwas von [[Dianzu]] wollen. Ich halte es für ratsam, ihnen nichts von Dianzu zu erzählen.  
+
+- **Zwei Anrufe bei den Giovanni**  
+    - [[Nu]]: Ich kann ja als Dianzu anrufen und fragen, was sie wollen.  
+    - [[Serafin]]: Andererseits könnte ich dich auch gegen Michael eintauschen.  
+  - Ob das ein trockener Scherz ist oder ernst gemeint, lässt sich an seiner Miene nicht ablesen.  
+  - Nu ruft [[Alberto Giovanni]] an, dessen Nummer er in Nacht 18 in Dianzus Telefonbuch gefunden hat.  
+    - [[Alberto Giovanni]]: Giovanni.  
+    - [[Nu]]: Guten Abend. Ich hab gehört, Sie suchen ALWA, weil Sie etwas über Dianzu wissen möchten.  
+    - [[Alberto Giovanni]]: Woher haben Sie meine Nummer noch gleich?  
+    - [[Nu]]: Ich helfe Ihnen doch wegen Ihres verstorbenen Familienmitglieds.  
+    - [[Alberto Giovanni]]: Richtig. Unsere Abgesandten sind leider gerade anderweitig beschäftigt. Wir müssen uns kurz fassen. Wir kommen auf Sie zu.  
+  - Danach ruft Nu bei der Sicherheitsfirma der Giovanni an.  
+    - Stimme am Telefon: Guten Abend.  
+    - [[Nu]]: Hallo, hier ist Nu. Ich hab möglicherweise Informationen für Sie.  
+    - Stimme am Telefon: Wer sind Sie? Und möchten Sie Personenschutz organisieren?  
+    - [[Nu]]: Ich such jemanden, der mir Informationen geben kann.  
+    - Stimme am Telefon: Wir sind ein Personen- und Eventschutz.  
+    - [[Nu]]: Und Sie sind nicht von Geblüt?  
+    - Stimme am Telefon: Ich weiß nicht, worum es geht, aber wir können Ihnen gern ein Angebot zuschicken.  
+    - [[Serafin]]: Auch Worte wie „von Geblüt“ sind gefährlich und sollten am Telefon nicht fallen. Der Mann wusste offensichtlich nichts, und ich sehe nicht, was die Frage gebracht hätte.  
+
+- **Der Torso im Keller**  
+    - [[Nu]]: Kann ich dir sonst bei irgendwas helfen, Serafin?  
+    - [[Serafin]]: Ich möchte herausfinden, wie das mit Giuseppe ablief. Gideon, hast du diesen Daniel Cox noch?  
+  - Gemeint ist [[Dominik Cox]], der Torso aus dem [[Penner Bunker]] (Nacht 17).  
+    - [[Gideon Poxwell]]: Aber natürlich. Fachgerecht kühl gelagert. Ich konnte feststellen, dass der zelluläre Verfall bei diesem Körper nicht fortschreitet. Gekühlt habe ich ihn trotzdem.  
+    - [[Serafin]]: Du bist doch in der Blutmagie bewandert.  
+    - [[Gideon Poxwell]]: Ja, ich bin der Blutmagie mächtig.  
+    - [[Serafin]]: Kannst du ihn aufwecken?  
+    - [[Gideon Poxwell]]: Das halte ich für keine gute Idee. Hast du seinen Körper gesehen? Er hat weder Arme noch Beine. Das ist ein erbärmliches Dasein. Ich wüsste auch gar nicht, wie man ihn aufwecken sollte.  
+  - In [[Elowen]]s Kopf werden Stimmen laut. Eine spottet, sie könne doch gar nichts, sie sei sowieso viel zu schlecht. Eine andere spornt sie an: Du schaffst das.  
+    - [[Elowen]]: Ich kann ihn aufwecken.  
+    - [[Gideon Poxwell]]: Erstaunlich. Ich führe euch hin.  
+  - Bevor sie in den Keller gehen, holt Gideon noch Holz von einem der zertrümmerten Möbelstücke.  
+  - Gideons Keller ist zugleich ein Leichenlager, mit einer Kühlkammer, in der die Toten einzeln in Fächern liegen. Der Torso liegt auf dem Tisch.  
+    - [[Elowen]]: Uhh, das wird schwer. Nur ein Torso. Ich brauch auf jeden Fall eure ganze Kraft dafür. Ihr kennt das ja, Wiederbeleben. Aber er ist ja nur ein Torso, und ich nehme stark an, dass er mal ein Vampir war. Da muss man schon kräftiger zugange gehen und von allen Seiten auf ihn einwirken.  
+    - [[Serafin]]: Bist du sicher, dass wir ihn damit nicht noch weiter verletzen?  
+    - [[Elowen]]: Kennst du dich damit aus? Dann zeig mal.  
+  - Serafin holt aus, um ihr eine Ohrfeige zu geben. Elowen fängt seine Hand ab und meint, die könne er gleich auf den Torso schlagen.  
+    - [[Serafin]]: Und jetzt?  
+    - [[Elowen]]: Na, weiter beleben.  
+  - Serafin befiehlt ihr, es zu tun (**Beherrschen**).  
+  - Nu ruft [[Jeanette]] an.  
+    - [[Nu]]: Ich hab da so ein Problem. Vor mir liegt der Torso von einem von uns. Wie macht man den wieder an? Wie startet man so einen? Hast du ein Starterkabel oder so? Ich sag meistens „Beweg dich“, und dann bewegen die sich. Aber so ein Typ ohne Arme und Beine …  
+    - [[Jeanette]]: Geh mal ein bisschen nach links.  
+  - Sie scheint zu sehen, was Nu sieht.  
+    - [[Jeanette]]: Mhm. Hopfen und Malz verloren. Kommt drauf an, wie lange er schon so liegt. Nach ein paar Jahren kommt der von selbst wieder zu sich. Bist du sicher, dass das einer von uns ist? Der sieht aus, als hätte er sich mit einem Lupin angelegt. Ich tippe, der ist noch nicht alt. Zwei bis fünf Jahre, dann ist er wieder wie neu. Die Hecata könnten dafür sorgen, dass man mit ihm reden kann. Oder ich mach was mit ihm.  
+    - [[Serafin]]: Du solltest aufhören, am Telefon „Hecata“ zu sagen.  
+    - [[Jeanette]]: Zeig mir mal den anderen Typen.  
+  - Nu dreht sich zu Serafin und sieht ihn an.  
+    - [[Jeanette]]: HALT'S MAUL.  
+  - Serafin verstummt. Für den Rest des Gesprächs verliert er kein Wort mehr.  
+    - [[Jeanette]]: Ich hab hier noch was zu tun. Das kriegt ihr schon hin.  
+    - [[Nu]]: Ja, das schaffen wir. Dachte nur, du hättest vielleicht 'ne Idee.  
+    - [[Jeanette]]: Was wollt ihr überhaupt mit dem?  
+    - [[Gideon Poxwell]]: Er könnte Informationen über ALWA haben.  
+    - [[Jeanette]]: Hast du eigentlich mitbekommen, dass meine Schwester gestern nicht gewählt wurde? Dumme Bitch. Zeig der Reporterin doch mal das Video.  
+  - Gemeint ist das Video aus Nacht 13, auf dem angeblich [[Therese Voerman]] mit Dianzu zu sehen ist.  
+
+- **Elowens Blick in den Torso**  
+  - Nu ruft [[Jonny Nightshade]] an und gibt ihm Gideons Adresse.  
+    - [[Gideon Poxwell]]: Wir könnten ihm etwas Blut geben.  
+  - Elowen betrachtet den Stumpf. Ihre Augen rollen nach oben, für einen Moment ist sie nicht mehr bei ihnen.  
+    - [[Elowen]]: Ich habe gerade erfahren, dass er seine Arme und Beine durch Werwölfe verloren hat. Er hat gesagt, durch Werwölfe.  
+    - [[Nu]]: Ein Werwolf also.  
+    - [[Gideon Poxwell]]: Bemerkenswert. Wenn auch, der Ordnung halber: Aufgeweckt hast du ihn nicht.  
+  - Nu schickt Alberto Giovanni eine SMS: „Es war ein Wolf.“  
+
+- **Jonny Nightshade**  
+  - Es klingelt. Gideon geht zur Tür. Davor steht Jonny Nightshade. Nu begrüßt ihn und zieht die Maske herunter.  
+    - [[Jonny Nightshade]]: Alter … ich dachte, du bist tot.  
+    - [[Nu]]: Lange Geschichte. Komm, wir gehen direkt runter in den Keller, ich zeig dir was.  
+    - [[Gideon Poxwell]]: Wer ist das überhaupt?  
+    - [[Nu]]: Ein alter Freund von uns. Serafin kennt ihn auch.  
+    - [[Jonny Nightshade]]: Wohnst du jetzt hier?  
+    - [[Nu]]: Nee, der Doc.  
+  - Jonny und Gideon begrüßen sich. Dann fällt Jonnys Blick auf Elowen. Er begrüßt sie und kann von da an kaum noch die Augen von ihr lassen.  
+  - Auf dem Weg nach unten:  
+    - [[Jonny Nightshade]]: Sag mal, was ich mich schon länger frage: Warum haben wir diesem aufgeblasenen Typen eigentlich das Tape gegeben?  
+    - [[Nu]]: Dem Prinzen?  
+    - [[Jonny Nightshade]]: Ja, genau.  
+    - [[Nu]]: Ich glaub, der hat uns dazu gezwungen.  
+  - Gemeint sind die verschlüsselten Aufnahmen aus Grouts Büro, die die Gruppe in Nacht 8 Prinz LaCroix übergab.  
+  - Im Keller:  
+    - [[Nu]]: Kannst du uns helfen? Wir würden gern mit dem da reden. Oder mit ALWA, der ist ja noch bei mir.  
+    - [[Jonny Nightshade]]: Äh, also wenn wir mit Toten reden wollen, brauch ich halt ein [[Feather]].  
+  - Elowen zieht eine Feder hervor und hält sie ihm hin. Jonny grinst, schaut aber mehr sie an als die Feder.  
+    - [[Jonny Nightshade]]: Sag mal, findest du mich eigentlich mit oder ohne Sonnenbrille besser?  
+  - Elowen lächelt, und die beiden tauschen Nummern.  
+    - [[Jonny Nightshade]]: Ich hab's nicht so mit Technik. Am besten SMS oder so. Oder ich komm einfach persönlich vorbei, wenn du mir sagst, wo du wohnst.  
+    - [[Jonny Nightshade]]: Und, sollen wir nachher was essen gehen? Da hinten sahen die Leute richtig lecker aus.  
+    - [[Elowen]]: Ja, also … dann komm ich mit.  
+    - [[Nu]]: Moment, du wolltest uns doch erst mit dem Typen helfen.  
+    - [[Jonny Nightshade]]: Klar. Ich bin der übelste Nekromant. Schau mal hier: Schatten.  
+  - Sein Schatten an der Wand lässt die Bizepse spielen, eher für Elowen als für Nu.  
+    - [[Nu]]: Wir wollten doch eigentlich noch mit ALWA reden.  
+    - [[Jonny Nightshade]]: Ja, dann: Wo ist seine Leiche?  
+    - [[Nu]]: Joa … ich musste ihn verspeisen.  
+    - [[Jonny Nightshade]]: Oh. Uh. Jaaa, das macht's schwer. Dafür bräucht ich einen Geist.  
+    - [[Nu]]: Und was ist mit dem Stummel hier?  
+    - [[Jonny Nightshade]]: Lebt der noch?  
+    - [[Gideon Poxwell]]: Er ist ein Vampir. In Starre.  
+    - [[Jonny Nightshade]]: Das lässt sich ändern.  
+    - [[Gideon Poxwell]]: Nicht, wenn es sich vermeiden lässt.  
+    - [[Jonny Nightshade]]: Mhm. Ja, also … mhm. Habt ihr irgendwas, das ihm wichtig ist?  
+  - Gideon holt eine riesige Schaumstoffhand, die zusammen mit dem Torso gekommen ist.  
+    - [[Jonny Nightshade]]: Joa, das Problem ist: Der lebt ja noch. Da kann ich nichts machen.  
+  - Er wendet sich wieder Elowen zu.  
+    - [[Jonny Nightshade]]: Tja, dann haben wir ja jetzt Zeit für unser Date. Ich jag dir was. Irgendwelche Vorlieben?  
+    - [[Elowen]]: Nur nichts Modriges.  
+  - Dabei wirft sie Gideon einen Seitenblick zu.  
+    - [[Gideon Poxwell]]: Es steht dir jederzeit frei, auswärts zu essen.  
+  - Jonny lässt mit seinem Schattenarm ein paar Dinge vom Regal fallen.  
+    - [[Gideon Poxwell]]: He! So geht das aber nicht.  
+
+- **Das Ende der Nacht**  
+  - Gideon gibt dem Torso Blut aus einer der Leichen. Elowen macht sich darüber lustig.  
+  - Elowen zieht mit Jonny zu ihrem Date los. Gideon bleibt zurück, um Rituale durchzuführen.  
+
+---
