@@ -159,7 +159,7 @@
   - [[Thijs]] tritt hervor. „Du kommst mit." – „Zurück zu den Tremere?" [[Thijs]] nickt langsam.  
   - [[David Harker]] stellt sich auf einen Kampf ein. Der dauert nicht lange. [[Thijs]] überwältigt ihn und treibt ihm einen Pfahl ins Herz.  
   - Er sichert ihn und ruft [[Marcus Shaw]] an, der ein Treffen mit [[Aischa]] arrangiert. [[Thijs]] bringt [[David Harker]] in eine verlassene Lagerhalle und berichtet knapp, wie der Zugriff gelaufen ist.  
-  - [[Aischa]]: „Was treiben die Warlocks jetzt schon wieder…" Sie ordnet an, dass [[David Harker]] von einem der Ihren untersucht wird.  
+  - [[Aischa]]: „Bei Gott, was treiben die Warlocks jetzt schon wieder…" Sie ordnet an, dass [[David Harker]] von einem der Ihren untersucht wird.  
 
 - **David Harkers Befragung**  
   - Gemeinsam mit [[Aischa]] und [[Marcus Shaw]] bringt [[Thijs]] den gepfählten [[David Harker]] zu [[Gideon Poxwell]] – sie zieht einen Klanskameraden hinzu, weil sie den Tremere grundsätzlich misstraut und gegenprüfen lassen will, ob an der Sache etwas faul ist.  

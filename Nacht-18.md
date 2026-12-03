@@ -330,7 +330,7 @@
 
 - **Ein Ventrue an der Tür**  
   - Es klingelt. Vor der Tür steht [[Edric Ashford]]. Er ist kurz angebunden und sichtlich genervt, dass er das hier persönlich erledigen muss.  
-    - [[Edric Ashford]]: Wie kann es sein, dass der Camarilla noch immer kein Ghul vorliegt, über den man Sie erreicht? Es ist unter meiner Würde, ich sage es daher nur einmal. Wegen der angespannten Lage fordert die Camarilla von gewissen Mitgliedern Beiträge zur Versorgung der Unseren. Ab heute zwanzig Liter frisches Blut pro Nacht, gut verträglich. Wir gehen davon aus, dass Sie zustimmen. Hinterlegen Sie an geeigneter Stelle, welchen Ghul wir kontaktieren können. Das nächste Mal kommen unsere Ghule. Die erste Lieferung ist morgen um diese Uhrzeit fällig.  
+    - [[Edric Ashford]]: Wie kann es sein, dass der Camarilla noch immer kein Ghul vorliegt, über den man Sie erreicht? Es ist unter meiner Würde, ich sage es daher nur einmal. Wegen der angespannten Lage fordert die Camarilla von gewissen Mitgliedern Beiträge zur Versorgung der Unseren. Ab heute zehn Einheiten frisches Blut pro Nacht, gut verträglich. Wir gehen davon aus, dass Sie zustimmen. Hinterlegen Sie an geeigneter Stelle, welchen Ghul wir kontaktieren können. Das nächste Mal kommen unsere Ghule. Die erste Lieferung ist morgen um diese Uhrzeit fällig.  
   - Damit dreht er sich um und geht.  
   - Hinter ihm taucht der muskulöse Mann auf und stellt seinen Fuß in die Tür. Gideon lässt ihn nur unter einer Bedingung herein: Er muss die Dachtür ersetzen. Der Mann nickt einmal knapp und tritt ein.  
     - Muskulöser Mann: Lieutenant [[Gideon Breaker]].  

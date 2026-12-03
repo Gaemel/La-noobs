@@ -130,11 +130,11 @@
     - [[Garry Golden]]: Wer sind Sie, hier jemanden vorzuschlagen?  
     - [[Therese]]: Halt. Er ist einer von uns und darf abstimmen. Und ich unterstütze die Forderung, alle auf Blutsbande zu prüfen.  
     - [[Maximilian Strauss]]: Ich biete mich an, diese Prüfungen durchzuführen. Mein Klan ist in der Blutmagie am weitesten bewandert.  
-    - [[Aischa]]: Veto. Wir sind die Gelehrten. Wir prüfen.  
+    - [[Aischa]]: Veto. Wallah, wir sind die Gelehrten. Wir prüfen.  
     - [[Garry Golden]]: Ich schlage vor, dass jeder von Ihnen ein Mitglied des jeweils anderen Klans bestimmt, um jede Manipulation im Keim zu ersticken. Beide Prüfungen finden unabhängig voneinander statt. Sollte das Urteil nicht wie aus einem Munde klingen, wissen wir, dass man uns manipuliert. Um dem vorzubeugen, schlage ich vor, in diesem Fall dem Verräter und dem tragischen Opfer gleichermaßen den endgültigen Tod zuzuweisen.  
   - Aischa und Strauss nicken. Weitere Nominierungen gibt es nicht.  
     - [[Garry Golden]]: Gut. Dann bestimmen nun die beiden Vorsteher der prüfenden Klans jeweils den Prüfer aus den Reihen der Gegenseite.  
-    - [[Aischa]]: Moment, ich kenne doch nicht einmal die Hälfte seiner Klansmitglieder. Aber wenn Sie mich so bedrängen: Da gibt es doch diesen David Harker. Ein junges Mitglied seines Klans. Vielleicht steht er noch nicht ganz unter dem Bann seines Primogens.  
+    - [[Aischa]]: Moment, ich kenne nicht einmal die Hälfte von seinen Klansleuten. Aber wenn du mich so drängst: Da gibt es diesen David Harker. Ein junges Mitglied von seinem Klan. Vielleicht steht er noch nicht ganz unter dem Bann von seinem Primogen.  
     - [[David Harker]]: Vielen Dank. Ich nehme diese Ehre an.  
   - Gideon erkennt ihn wieder. In Nacht 12 hat er Harkers Blut gelesen und dabei einen Blutbund gefunden, nur nicht, an wen.  
     - [[Maximilian Strauss]]: Nun denn, ich tue es Ihnen gleich und nominiere ein junges Mitglied der Banu Haqim. Doktor Poxwell, fühlen Sie sich imstande, das durchzuführen?  
@@ -182,7 +182,7 @@
     - [[Maximilian Strauss]]: Das ist ein Unding! Wir wurden angegriffen, gleich nach der Geste des Friedens. Unsere Sheriffin hätte das verhindern müssen. Und wer hat es getan? Fremde! Schämen Sie sich, Aischa.  
     - [[Carter Blake]]: Schweigt. Ich gebe Ihnen teilweise recht, das lag nicht in der Zuständigkeit unserer Gäste. Und es trifft sehr gut den Punkt, an dem ich weitermachen wollte. Aischa, ich muss Ihnen den Titel der Sheriffin entziehen. Sie haben der Camarilla eindeutig gute Dienste geleistet, auch wenn das hier eine kleine Unsauberheit war. Ich möchte Klan Banu Haqim im Rat der Primogene sehen, und Sie darin.  
   - Aischa braucht einen Moment. Ob das eine Beförderung ist oder eine Strafe, scheint sie selbst nicht recht zu wissen.  
-    - [[Aischa]]: Ja, mein Prinz. Vielen Dank.  
+    - [[Aischa]]: Ja, mein Prinz. Gott vergelte es dir.  
   - Blake erklärt den offiziellen Teil für beendet.  
 
 - **Nach der Zeremonie**  
