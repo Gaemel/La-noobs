@@ -65,6 +65,7 @@
     - [[Thijs]]: Boah. Keine Ahnung.  
   - Irgendwo zwischen dem Elysium und diesem Moment fehlt ein Stück Zeit, und keiner kann sagen, wie groß es ist.  
   - Die Gruppe beschließt, Garrys Auftrag jetzt nachzugehen. Nu telefoniert und bekommt von Garry die Adresse eines der Ghule.  
+  - *(Hier fehlt ein Stück im Log: Wie Thijs nach der Sache mit den Bahari wieder zur Gruppe gestoßen ist, ist nicht überliefert. Wer sich erinnert, bitte beim Spielleiter melden.)*  
 
 - **Das falsche Haus**  
   - Eine ruhige Wohnstraße, tief in der Nacht. Die Gruppe klingelt, allerdings am Haus gegenüber. Eine alte Dame reißt die Tür auf, aus dem Schlaf geklingelt und entsprechend gelaunt.  
