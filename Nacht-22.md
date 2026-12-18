@@ -1,0 +1,153 @@
+## [[2023.06.21]] - **Ein Geschenk für den Prinzen** (öffentliches Wissen)  
+### Sessions::  
+### Tags:: #Tag  
+
+- **Ein Gast mit Koffer**  
+  - Die Nacht bricht herein. [[Gideon Poxwell]] und [[Nu]] erwachen in der Praxis. Nicht lange, da klopft es an der Vordertür, ganz manierlich, wie es sich gehört.  
+  - Vor der Tür steht ein Mann, Anfang dreißig, etwas kleiner als der Durchschnitt und eigentlich ganz nett anzusehen. Neben sich hat er einen Koffer, so groß, dass beinahe ein Mensch hineinpassen würde.  
+    - [[Gideon Poxwell]]: Guten Abend. Was kann ich für Sie tun?  
+    - Fremder: Ich möchte zum Prinzen. Ich habe ein Geschenk für ihn, das ich persönlich abliefern will.  
+    - [[Nu]]: Klingt nach 'ner längeren Geschichte. Komm rein, das bereden wir drinnen.  
+  - Drinnen stellt sich der Mann als [[Jacob]] vor.  
+    - [[Jacob]]: Ich bin neu in der Stadt und möchte mich beim Prinzen vorstellen, wie es sich gehört. Ich erwarte, dass man mich zu ihm bringt.  
+  - Gideon und Nu haben ein paar Fragen an den Neuankömmling.  
+    - [[Gideon Poxwell]]: Darf ich fragen, wie lange Sie schon verstorben sind? Rein aus fachlichem Interesse.  
+    - [[Jacob]]: Das geht Sie nichts an.  
+    - [[Nu]]: Und welcher Klan?  
+    - [[Jacob]]: Geht euch ebenfalls nichts an.  
+  - Viel mehr ist aus ihm nicht herauszubekommen.  
+
+- **Die Lieferung**  
+  - Nach einer Weile wird Jacob ungeduldig.  
+    - [[Jacob]]: Ich sitze hier und warte, und niemand bietet mir auch nur etwas zu trinken an. Eine bemerkenswerte Gastfreundschaft.  
+    - [[Gideon Poxwell]]: Zu trinken. Ja. Natürlich. Getränke. Blut. Die Lieferung!  
+  - Über Jacobs Beschwerde ist Gideon etwas eingefallen: Die Blutlieferung für die Camarilla muss heute Nacht bereitstehen. Seit Ashford sie in Nacht 19 verdoppelt hat, sind es zwanzig Einheiten. Er ruft [[Tobi]].  
+    - [[Gideon Poxwell]]: Tobi, die Lieferung für die Camarilla. Zwanzig Einheiten, bitte, sauber etikettiert. Und nimm die guten Konserven.  
+    - [[Tobi]]: Zwanzig, Herr Doktor. Mach ich sofort.  
+  - Dann geht Gideon zum Vordereingang und entfernt dort sein Schutzzeichen gegen Ghule ([[Ward against Ghouls]]), wie es die Primogene bei der Anhörung im Elysium in Nacht 21 verlangt haben. In seinen privaten Räumen bleiben die Zeichen. Wer heute die Lieferung abholt, verbrennt sich an der Klinke nicht mehr die Hand wie [[Friedrich Falkenstein]] in Nacht 19.  
+    - [[Gideon Poxwell]]: Verkehrsfläche der Camarilla. Nun denn.  
+
+- **Telefonate**  
+  - Während Gideon beschäftigt ist, versucht [[Nu]] herauszufinden, wie man überhaupt an eine Audienz beim Prinzen kommt. Er probiert es bei ein paar Leuten, zuerst bei [[Jeanette]].  
+    - [[Nu]]: Hey, Jeanette. Kurze Frage: Wie kriegt man eigentlich 'nen Termin beim Prinzen?  
+    - [[Jeanette]]: Beim Prinzen? Schätzchen, sehe ich aus wie seine Sekretärin? Mich lässt da keiner rein.  
+    - [[Jeanette]]: Ruf doch meine Schwester an. Wenn du dich traust. Die hat ja ein Herz für junge Männer, die neu in der Stadt sind.  
+  - Eine Anspielung auf das Video aus Nacht 9: Jeanette, als Therese verkleidet, mit [[Dianzu]]. Seitdem benutzt sie es, um ihre Schwester bloßzustellen; Gideon hat es in Nacht 13 zu sehen bekommen.  
+    - [[Nu]]: Danke, ich verzichte.  
+  - Stattdessen ruft er [[Serafin]] an.  
+    - [[Nu]]: Serafin, hier sitzt ein Neuer mit 'nem riesigen Koffer. Will unbedingt zum Prinzen. Kannst du rüberkommen?  
+    - [[Serafin]]: Ein Neuankömmling, der beim Prinzen vorsprechen möchte? Dann sollte man ihn nicht warten lassen. Ich eile.  
+  - Während sie auf Serafin warten, wendet sich Gideon wieder an den Gast.  
+    - [[Gideon Poxwell]]: Wenn Sie gestatten: Mit einer kleinen Blutprobe und dem passenden Verfahren könnte ich Ihnen einiges über Ihre Herkunft sagen. Gewisse Marker sind recht aufschlussreich. Rein wissenschaftlich, versteht sich.  
+    - [[Jacob]]: Nein.  
+
+- **Ein gereifter Jahrgang**  
+  - Serafin trifft ein, kurz nachdem Gideon die Lieferung für die Camarilla fertig gemacht hat.  
+    - [[Serafin]]: Einen guten Abend allerseits. Serafin, Magier und Theaterbesitzer. Sehr erfreut.  
+  - Jetzt bietet Gideon seinen Gästen doch noch etwas zu trinken an, Nu und Jacob. Die guten Konserven sind für die Camarilla zurückgelegt, aus Angst oder aus Respekt. Was übrig bleibt, ist das Schlechteste, das er gerade im Haus hat: altes, ranziges Blut, aus Leichen gezogen.  
+    - [[Gideon Poxwell]]: Bitte sehr. Ein, sagen wir, gereifter Jahrgang.  
+  - Jacob verzieht das Gesicht. Wie es um die Gastfreundschaft in diesem Haus bestellt ist, muss er nicht noch einmal sagen.  
+
+- **Der Weg zum Prinzen**  
+  - Serafin überlegt, wie man so kurzfristig an den Prinzen herankommt. Dann ruft er im Sekretariat seiner Primogenin [[Veronix]] an. Ein Neuankömmling sei in der Stadt, lässt er ausrichten. Er möchte sich beim Prinzen vorstellen und ihm ein Geschenk überreichen.  
+  - Man werde zurückrufen, heißt es. Der Rückruf kommt schnell: Ein Wagen sei schon unterwegs.  
+  - Es ist ein Taxi, und der Fahrer ist ausgesprochen zuvorkommend. Unterwegs sieht er immer wieder in den Rückspiegel.  
+    - Taxifahrer: Darf ich fragen, warum der Herr da hinten eine Maske trägt?  
+    - [[Serafin]]: Wir sind auf dem Weg zu einem Maskenball. Unser Freund konnte es schlicht nicht erwarten.  
+    - [[Nu]]: Man muss sich ja reinfühlen.  
+  - Der Fahrer nickt und fragt nicht weiter.  
+
+- **Audienz über der Feuerleiter**  
+  - Das Taxi hält vor einem verlassenen, ziemlich heruntergekommenen Haus, gegenüber dem [[Asp Hole]]. Über die Feuerleiter geht es nach oben. Dort empfängt sie Prinz [[Carter Blake]].  
+    - [[Carter Blake]]: Na, was gibt's? Wer ist der Neue?  
+  - Jacob tritt vor.  
+    - [[Jacob]]: Mein Name ist Jacob. Ich bin neu in der Stadt und bitte um die Erlaubnis, mich hier niederzulassen. Und ich habe ein Geschenk mitgebracht.  
+  - Er öffnet den Koffer. Darin liegt zusammengekrümmt ein Mann, allem Anschein nach ein Vampir, mit einem Pflock im Herzen.  
+    - [[Jacob]]: Dieser hier hat einst den Erzeuger von Prinz [[LaCroix]] vernichtet. Ich habe ihn für den Prinzen gefangen.  
+    - [[Carter Blake]]: Für LaCroix. Tja. LaCroix ist tot. Seit ein paar Nächten bin ich der Prinz.  
+  - Jacob war schlecht informiert. Vom Prinzenwechsel wusste er nichts, er ist ja auch erst wenige Nächte her. Blake nimmt es ihm nicht übel.  
+    - [[Carter Blake]]: Trotzdem, Respekt. Den hast du ganz allein hergeschleppt? Das zeugt von Loyalität, und die weiß ich zu schätzen. Es gibt da nur ein Problem. Welcher Klan?  
+    - [[Jacob]]: [[Lasombra]].  
+    - [[Carter Blake]]: Ah. Da haben wir's. Nach einem Dekret meines Vorgängers dürfen sich in L. A. nie mehr als drei Lasombra aufhalten.  
+  - Dieses Dekret hat Blake in Nacht 21 selbst gegenüber Serafin erwähnt. Jetzt greift Serafin ein.  
+    - [[Serafin]]: Wenn Ihr gestattet, mein Prinz: Das ist eine Regel des alten Prinzen. Darf man fragen, ob sie unter Eurer Herrschaft noch gilt? Oder ob ein Neuankömmling, der mit so viel Ergebenheit vor Euch tritt, auf Gnade hoffen darf?  
+  - Blake denkt kurz nach. Dann lenkt er ein.  
+    - [[Carter Blake]]: Weißt du was? Du hast recht. Neuer Prinz, neue Regeln. Jacob, du darfst bleiben.  
+    - [[Carter Blake]]: Aber nicht allein. Die Jungen in dieser Stadt werden sich bald zu Klüngeln zusammenschließen müssen. Füreinander einstehen, füreinander haften. Du fängst schon mal damit an. Du gehörst ab heute zu denen hier.  
+  - Er deutet auf Gideon, Nu und Serafin. Dann verabschiedet er die Gruppe.  
+
+- **Logan**  
+  - Zurück an der Praxis macht sich Jacob davon.  
+  - Nu bemerkt eine Gestalt oben auf dem Dach der Praxis. Im nächsten Moment springt sie herunter, zwei Stockwerke tief, und landet vor ihnen. Es ist der Anführer der Fremden vom Dach aus der letzten Nacht. Mit ihm kommen seine Brüder, unter ihnen die Zwillinge. Sie halten sich im Hintergrund und überlassen ihm das Reden.  
+  - Er deutet zur Tür.  
+    - Anführer: Nicht hier draußen. Drinnen.  
+  - Drinnen stellt er sich vor.  
+    - [[Logan Bennett]]: Logan. Mehr Namen kriegt ihr nicht.  
+  - Ihm und seinen Brüdern geht es um eine einzige Sache.  
+    - [[Logan Bennett]]: Ashford. Der Dreckskerl hat unsere Eltern umbringen lassen. Wir kriegen ihn. Egal wie.  
+  - Die Gruppe versteht unter seinen Eltern die Erzeuger der Geschwister.  
+  - Gideon kennt [[Edric Ashford]] gut genug. Er ist der [[Ventrue]], der in Nacht 18 die Blutlieferungen veranlasst und sie in Nacht 19 verdoppelt hat, nachdem die erste Abholung schiefgegangen war.  
+  - Dann kommt das Gespräch darauf, was es in den Nächten von L. A. sonst noch so gibt: Vampire, Werwölfe, Mumien. Die Gruppe redet ganz selbstverständlich davon, dass Ashford ein Vampir ist. Was Logan und seine Brüder selbst sein könnten, spricht dagegen niemand aus. Irgendwann fällt auch der Satz, dass ein Werwolf im Kampf jedem Vampir haushoch überlegen ist.  
+  - Logan hört aufmerksam zu.  
+    - [[Logan Bennett]]: Dass dieser verklemmte, bleiche, aus der Zeit gefallene Hurensohn Ashford ein Vampir ist, glaub ich sofort.  
+  - Sein Blick fällt auf Gideon, der gerade wieder mit irgendwelchen Blutproben hantiert, bleich und unheimlich wie immer.  
+    - [[Logan Bennett]]: Und bei dem da auch.  
+  - Weiter geht keiner darauf ein. Die Gruppe sieht es nicht als ihre Aufgabe, die Brüder aufzuklären. Es war ein freundliches Gespräch mit ein paar Informationen.  
+  - Dann geht es darum, wie es weitergehen soll, und jeder vertritt seinen Standpunkt.  
+    - [[Logan Bennett]]: Ashford muss weg. Darüber reden wir nicht.  
+    - [[Gideon Poxwell]]: Mein Anliegen ist bescheidener. Ich möchte, dass so wenig Ghule wie möglich zu Schaden kommen. Sie sind Werkzeuge, keine Täter. Und genau darum hat man uns gebeten: dass das Sterben unter ihnen aufhört.  
+    - [[Serafin]]: Und erlaubt mir eine Frage des Gewissens: Wollt Ihr wirklich Blut mit Blut vergelten, bis keiner mehr übrig ist, der sich erinnert, warum?  
+  - Am Ende ist es Nu, der Logan herumbringt, mit Überzeugungskraft und **Präsenz**.  
+    - [[Nu]]: Pass auf. Drei Nächte. Drei Nächte keine Toten. Wir sagen, das Problem ist gelöst. Ashford denkt, die Luft ist rein, und kriecht aus seinem Loch. Und dann wisst ihr, wo er ist.  
+  - Logan überlegt. Dann nickt er.  
+    - [[Logan Bennett]]: Drei Nächte.  
+  - Beim Abschied schüttelt er Nu die Hand. Dabei merkt Nu, dass es keine Hand ist, sondern eine riesige Pranke. Dann ist Logan weg, und seine Brüder mit ihm.  
+
+- **Ein präsidialer Fleck**  
+  - Nu und Serafin wollen gleich zu [[Garry Golden]], dem Primogen der [[Nosferatu]], und ihm melden, dass sein Auftrag erledigt ist und das Morden an den Ghulen aufhört. Gideon soll mitkommen.  
+  - Auf dem Weg nach draußen bleibt Gideon im Lieferraum stehen. Beim Abfüllen der zwanzig Einheiten für die Camarilla ist ein Tropfen auf den Boden gefallen und dort eingetrocknet. Gideon beugt sich darüber.  
+    - [[Gideon Poxwell]]: Faszinierend. Sehen Sie das? Die Stirn. Die Nase. Der Bart. Das ist Lincoln. Ein nahezu perfekter Lincoln.  
+    - [[Nu]]: Das ist ein Fleck, Doc.  
+    - [[Gideon Poxwell]]: Es ist ein Lincoln. Ich brauche Filterpapier. Und Ruhe.  
+  - Nu und Serafin versuchen noch, ihn mitzunehmen. Aber Gideon kniet bereits auf dem Boden und nimmt mit Filterpapier vorsichtig einen Abdruck. Er ist nicht mehr ansprechbar. Also fahren die beiden ohne ihn.  
+
+- **Auf dem Friedhof**  
+  - Serafin und Nu fahren zum [[Friedhof]] mitten in Hollywood, wo Garry Golden residiert. Zwischen den Gräbern suchen sie nach ihm, finden aber niemanden.  
+  - Serafin stellt sich in eine Ecke und beobachtet. Nu läuft derweil kreuz und quer über den Friedhof.  
+    - [[Nu]]: Garry! Garry! Gaaarry!  
+  - Da sagt dicht hinter Serafin eine Stimme:  
+    - Stimme: Sag deinem Freund, es ist unhöflich, auf einem Friedhof herumzuschreien. In zehn Minuten. Die Gruft dort hinten.  
+  - Ein Arm streckt sich an Serafin vorbei und deutet auf eine Gruft. Als Serafin sich umdreht, ist niemand mehr da.  
+  - Serafin geht zu Nu hinüber.  
+    - [[Serafin]]: Mäßige dich, mein Freund. Wir werden erwartet.  
+  - Nach zehn Minuten betreten sie die Gruft und leuchten mit einer Handytaschenlampe. Ein paar Stufen führen hinab, ein Stockwerk unter die Erde. Dort sitzt Garry Golden in einem großen Ohrensessel. Er dreht sich zu ihnen um und grinst.  
+    - [[Garry Golden]]: Ah. Ich habe euch erwartet.  
+  - Nu führt das Wort.  
+    - [[Nu]]: Auftrag erledigt. Das Morden an den Ghulen hat ein Ende.  
+    - [[Garry Golden]]: So. Und was heißt das genau? Wie hast du das hinbekommen?  
+    - [[Nu]]: Wir haben nett gefragt. Haben vernünftig mit ihnen geredet, und sie haben eingesehen, dass es besser ist aufzuhören.  
+    - [[Garry Golden]]: Ihr habt einfach mit ihnen geredet. Und die waren so lieb und haben euch das geglaubt.  
+  - Er lässt den Satz einen Moment stehen. Dann spricht er halblaut weiter, mehr zu sich selbst als zu den beiden.  
+    - [[Garry Golden]]: Allerdings ging es in meinem Auftrag auch nur darum, dass das Morden an den Ghulen aufhört. Wenn das wirklich so ist, ist er erfüllt. Und dass Ashford sich jetzt sicher fühlen darf … Nun ja. Damit lässt sich arbeiten.  
+  - Was er damit meint, können Nu und Serafin nicht einschätzen. Sieht er eine Falle für Ashford und lässt sie zuschnappen? Oder will er Ashford seinerseits als Köder benutzen?  
+    - [[Garry Golden]]: Ganz so, wie ich es mir gedacht hatte, hast du es nicht zu Ende gebracht. Aber gut. Fürs Erste bin ich zufrieden. Vorausgesetzt, die Morde fangen nicht wieder an.  
+  - Er überlegt kurz.  
+    - [[Garry Golden]]: Und weil du nun mal einer der Meinen bist, habe ich gleich die nächste Aufgabe für dich. [[Gregor Havitch]] ist verschollen. Er hat sich oft in der Nähe von Doktor Poxwells Praxis herumgetrieben. Nun, die Meinen sind Meister darin, zu verschwinden, das liegt in unserer Natur. Gewöhnlich weiß ich allerdings, wohin. Diesmal nicht. Also hör dich bei Poxwell um. Frag, ob er weiß, wo Gregor steckt. Und frag nicht nur. Schau dich auch ein bisschen um.  
+  - Er grinst.  
+    - [[Garry Golden]]: Der gute Doktor hat nämlich Leichen im Keller. Für einen Pathologen fast schon eine Berufskrankheit.  
+  - Und dann ist da noch etwas.  
+    - [[Garry Golden]]: Eigentlich müsste ich es sofort melden, wenn wilde [[Gangrel]] mordend und brandschatzend durch die Stadt ziehen. In meiner Position erst recht. Dem Sheriff. Nur dumm, dass der Prinz noch keinen ernannt hat. Ich weiß ja gar nicht, wem ich es sagen soll.  
+    - [[Garry Golden]]: In drei Nächten kann der neue Sheriff ernannt sein. Erst dann kann ich ihm Bescheid geben. Ihr versteht. Ihr habt drei Nächte.  
+  - Serafin hört den Spott heraus. Garry Golden hat sehr wohl eine Ahnung, wer Sheriff wird. Und er weiß, dass Serafin es auch weiß. Serafin wiederum weiß, dass Garry das weiß. Keiner der beiden spricht es aus.  
+
+- **Zurück in der Praxis**  
+  - Als Nu und Serafin zurückkommen, hat Gideon seinen Abdruck fertig. Stolz holt er eine flache Mappe hervor und blättert sie auf: seine Sammlung. Getrocknete Blutflecken auf Filterpapier, sorgsam beschriftet, jeder mit dem Umriss eines amerikanischen Präsidenten.  
+    - [[Gideon Poxwell]]: Washington. Ein sehr passabler Roosevelt. Und jetzt, endlich, Lincoln. Mit Bart.  
+  - Dann berichten Nu und Serafin von Garry Golden, wahrheitsgemäß und vollständig, auch von dem neuen Auftrag. Darauf hat Gideon eine Geschichte parat.  
+    - [[Gideon Poxwell]]: Gregor. Ja. Der war tatsächlich hier. Vor ein paar Nächten gab es eine Auseinandersetzung, an der zwei Anarchen beteiligt waren, Gregor und meine Wenigkeit. Gregor hat dabei, wie soll ich sagen, erheblich eingesteckt. Wir haben ihn zu dritt vor die Tür befördert. Seitdem hat er sich nicht mehr blicken lassen.  
+  - Nu und Serafin glauben ihm fürs Erste. Eine offensichtliche Lüge können sie jedenfalls nicht erkennen.  
+  - Dann sprechen alle drei über die Lage. Wie es jetzt weitergehen soll, ist unklar. Nutzt man die Abmachung mit den Bennetts, um Ashford eine Falle zu stellen? Oder doch den Geschwistern? Einig werden sie sich nicht.  
+  - Und dann ist da die Frist. Drei Nächte haben sie bei den Bennetts ausgehandelt, und drei Nächte gibt ihnen Garry Golden. Dabei kommt auch der Sheriff zur Sprache. Nu merkt, dass Serafin nicht ganz alles erzählt.  
+    - [[Nu]]: Moment. Was ist mit dem Sheriff? Du weißt doch auch nicht, wer das ist. Oder? Du weißt was.  
+    - [[Serafin]]: Ich hatte Gelegenheit, mit dem Prinzen darüber zu sprechen. Höchstwahrscheinlich bekommt [[Maria Castigador]] den Posten.  
+  - Mehr sagt er dazu nicht.  
