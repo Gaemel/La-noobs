@@ -35,8 +35,9 @@
   - Eine Anspielung auf das Video aus Nacht 9: Jeanette, als Therese verkleidet, mit [[Dianzu]]. Seitdem benutzt sie es, um ihre Schwester bloßzustellen; Gideon hat es in Nacht 13 zu sehen bekommen.  
     - [[Nu]]: Danke, ich verzichte.  
   - Stattdessen ruft er [[Serafin]] an.  
-    - [[Nu]]: Serafin, hier sitzt ein Neuer mit 'nem riesigen Koffer. Will unbedingt zum Prinzen. Kannst du rüberkommen?  
-    - [[Serafin]]: Ein Neuankömmling, der beim Prinzen vorsprechen möchte? Dann sollte man ihn nicht warten lassen. Ich eile.  
+    - [[Nu]]: Serafin, hier sitzt ein Neuer mit 'nem riesigen Koffer. Kannst du rüberkommen?  
+    - [[Serafin]]: Ein Neuankömmling? Ich eile.  
+  - Serafin hat schon aufgelegt, bevor Nu ihm sagen kann, was der Gast eigentlich will, und macht sich auf den Weg zu Gideon.  
   - Während sie auf Serafin warten, wendet sich Gideon wieder an den Gast.  
     - [[Gideon Poxwell]]: Wenn Sie gestatten: Mit einer kleinen Blutprobe und dem passenden Verfahren könnte ich Ihnen einiges über Ihre Herkunft sagen. Gewisse Marker sind recht aufschlussreich. Rein wissenschaftlich, versteht sich.  
     - [[Jacob]]: Nein.  
@@ -44,6 +45,7 @@
 - **Ein gereifter Jahrgang**  
   - Serafin trifft ein, kurz nachdem Gideon die Lieferung für die Camarilla fertig gemacht hat.  
     - [[Serafin]]: Einen guten Abend allerseits. Serafin, Magier und Theaterbesitzer. Sehr erfreut.  
+  - Erst jetzt erfährt er, worum es geht: Der Gast will zum Prinzen und hat ein Geschenk dabei.  
   - Jetzt bietet Gideon seinen Gästen doch noch etwas zu trinken an, Nu und Jacob. Die guten Konserven sind für die Camarilla zurückgelegt, aus Angst oder aus Respekt. Was übrig bleibt, ist das Schlechteste, das er gerade im Haus hat: altes, ranziges Blut, aus Leichen gezogen.  
     - [[Gideon Poxwell]]: Bitte sehr. Ein, sagen wir, gereifter Jahrgang.  
   - Jacob verzieht das Gesicht. Wie es um die Gastfreundschaft in diesem Haus bestellt ist, muss er nicht noch einmal sagen.  
