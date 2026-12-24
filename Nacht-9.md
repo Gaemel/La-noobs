@@ -26,7 +26,7 @@
 - **Zurück im Studio**  
   - [[ALWA]] trinkt Blut von [[Dianzu]].  
   - [[Madam Rich]] ruft [[Serafin]] an und weist ihn darauf hin, dass [[Dianzu]] seine Verantwortung sei und er ihn zügeln müsse.  
-  - [[Serafin]] ruft [[Dianzu]] an, sie verabreden sich. Er lässt sich berichten, was alles passiert ist – wird dabei zunehmend skeptisch und misstrauisch. "Dass du nicht mal weißt, was du falsch gemacht hast, ist ein Problem!" [[Dianzu]] wehrt ab, die Blutbank sei nicht seine Idee gewesen – Serafin hält dagegen: Er war dabei, er hätte die Maskerade nicht gefährden dürfen. [[Jürgens Miller]] wird gerade obduziert – der Vorfall muss vertuscht werden.  
+  - [[Serafin]] ruft [[Dianzu]] an, sie verabreden sich. Beim Treffen lässt er sich berichten, was alles passiert ist – wird dabei zunehmend skeptisch und misstrauisch. "Dass du nicht mal weißt, was du falsch gemacht hast, ist ein Problem!" [[Dianzu]] wehrt ab, die Blutbank sei nicht seine Idee gewesen – Serafin hält dagegen: Er war dabei, er hätte die Maskerade nicht gefährden dürfen. [[Jürgens Miller]] wird gerade obduziert – der Vorfall muss vertuscht werden.  
 
 - **Eine widersprüchliche Erinnerung**  
   - [[ALWA]] erzählt [[Serafin]] von Lil in der Blutbank und der Verbindung zu [[Therese Voerman]]. [[Dianzu]] behauptet, das habe er [[LaCroix]] bereits erzählt. [[Serafin]], der bei diesem angeblichen Gespräch dabei gewesen sein soll, kann sich nicht daran erinnern. Der Gruppe wird klar: Eine der beiden Erinnerungen muss falsch sein – wessen, bleibt offen.  

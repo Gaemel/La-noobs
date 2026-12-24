@@ -352,7 +352,7 @@
   - Serafin rennt auf Thijs zu, Thijs rennt weg. Dann hört Serafin auf und ist verschwunden. Thijs schaut auf den Peilsender.  
   - Serafin sucht den Sender, findet ihn an seiner Schuhsohle und befestigt ihn an einem Taxi, das nicht losfährt.  
   - Er schreibt Haiku.  
-    - [[Serafin]] (SMS): Tut mir leid, leider haben uns die Sterblichen gestört. Ich glaube nicht, dass Eli uns helfen konnte. Ich suche weiter nach Möglichkeiten. Die Polizei ist auf dem Weg, ich würde verschwinden.  
+    - [[Serafin]] (SMS): Tut mir leid, leider wurden wir gestört. Ich glaube nicht, dass Eli uns helfen konnte. Ich suche weiter nach Möglichkeiten. Die Polizei ist auf dem Weg, ich würde verschwinden.  
   - Thijs findet beim Bunker niemanden mehr und geht. Haiku ist noch da, ungesehen.  
   - Die Verstärkung trifft ein, findet den Torso und durchsucht den Bunker. Einer soll Donuts holen.  
 

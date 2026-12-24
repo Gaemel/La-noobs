@@ -8,7 +8,7 @@
   - [[Dianzu]] findet eine Nachricht von [[Linda Swan]], die sich mit ihm treffen will.  
   - Der Hunger drängt. Beim [[Wallmart]] meldet sich das Biest: Ihn überkommt der Zwang, einen der herumstehenden [[Butter Pounders]] zu dominieren, und er gibt ihm nach. Daraufhin umringt ihn die ganze Meute. Sie machen sich über seine schmächtige Figur lustig — er solle doch mal Butter kauen —, spucken ihn an und drängen ihn wieder hinaus, ohne dass er etwas kaufen kann. Die Vinothek hat geschlossen, [[Jeanette]] geht nicht ans Telefon – am Ende bleibt ihm nur seine letzte Schweineblut-Reserve zuhause.  
   - Ein Anruf: Ein [[Giovanni]] bietet an, die Security für Dianzus Benefizkonzert zu übernehmen – man wolle ja nicht, dass es zu dem einen oder anderen Unfall komme, bei einem Konzert könne schließlich viel passieren. [[Dianzu]] nimmt das Angebot für bare Münze und bedankt sich.  
-  - [[Serafin]] warnt ihn am Telefon, dass dieser Nachname in Kreisen der [[Hecata]] häufig vorkommt.  
+  - [[Serafin]] warnt ihn am Telefon, dass dieser Nachname in einer gewissen Bestatterbranche häufig vorkommt. Gemeint sind die [[Hecata]]; beim Namen nennt er sie am Telefon nicht.  
 
 - **Thijs richtet sich ein**  
   - [[Thijs]] entpfählt [[Étienne]] in seiner neuen Wohnung und gibt ihm Blut – ohne Wirkung, [[Étienne]] bleibt bewusstlos.  

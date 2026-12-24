@@ -79,7 +79,7 @@
 
 - **Nachwehen**  
   - [[Dianzu]] übernachtet bei [[Thijs]] und lässt sich per Taxi hinbringen.  
-  - [[Serafin]] ruft [[Madam Rich]] an und berichtet vom Vorfall – er erwähnt, dass [[Dianzu]] Linda getroffen, sie aber nicht wie aufgetragen getötet hat. Er fragt, ob das Herausziehen des Pfahls bei [[Michael]] dessen Raserei beenden würde.  
+  - [[Serafin]] ruft [[Madam Rich]] an und berichtet in verklausulierten Worten vom Vorfall – sinngemäß erwähnt er, dass [[Dianzu]] Linda getroffen, sie aber nicht wie aufgetragen getötet hat. Er fragt, ob das Herausziehen des Pfahls bei [[Michael]] dessen Raserei beenden würde.  
   - [[Dianzu]] schreibt [[Linda Swan]] eine rührende SMS und kontaktiert [[Jeanette]], um sie zur Rede zu stellen. "Warst du das?" – "Was denn?" – "Die Bombe." – "Ja, wieso auch nicht." Für [[Dianzu]] ist das ein Geständnis. Er informiert [[ALWA]] per SMS darüber.  
 
 ---
